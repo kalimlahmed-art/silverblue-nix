@@ -12,6 +12,7 @@ This image provides:
 - rpm-ostree installed host packages:
   - `tailscale`
   - `mullvad-vpn`
+  - `mate-polkit` (host polkit agent for MangoWM; Nixpkgs' build hardcodes NixOS's helper path)
 - enabled host service:
   - `tailscaled.service`
 

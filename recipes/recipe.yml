@@ -30,6 +30,9 @@ modules:
     install:
       - tailscale
       - mullvad-vpn
+      # Host polkit agent for MangoWM: Nixpkgs' mate-polkit hardcodes NixOS's
+      # /run/wrappers/bin/polkit-agent-helper-1 and fails on Fedora.
+      - mate-polkit
 
   - type: systemd
     system:
