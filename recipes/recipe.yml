@@ -33,6 +33,9 @@ modules:
       # Host polkit agent for MangoWM: Nixpkgs' mate-polkit hardcodes NixOS's
       # /run/wrappers/bin/polkit-agent-helper-1 and fails on Fedora.
       - mate-polkit
+      # MangoWM desktop shell and clipboard helper (from Fedora's own repo, not Nix).
+      - noctalia
+      - wl-clipboard
 
   - type: systemd
     system:
