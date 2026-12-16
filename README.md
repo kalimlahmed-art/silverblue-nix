@@ -13,8 +13,11 @@ This image provides:
   - `tailscale`
   - `mullvad-vpn`
   - `mate-polkit` (host polkit agent for MangoWM; Nixpkgs' build hardcodes NixOS's helper path)
+  - `noctalia`
+  - `wl-clipboard`
 - enabled host service:
   - `tailscaled.service`
+- sibling NVIDIA variant (`recipes/recipe-nvidia.yml` -> `silverblue-nix-nvidia`) adding BlueBuild's `akmods` module (`base: main`, `nvidia-driver: nvidia-open`) for Turing+ NVIDIA hosts
 
 The image intentionally does **not** ship `nix-directory.service` or `nix.mount`. Those unit names are owned by the Determinate Nix installer; shipping them in the image causes installer conflicts.
 
@@ -26,6 +29,7 @@ User tools and shell/editor/terminal configuration are managed from the separate
 
 ```bash
 bluebuild validate recipes/recipe.yml
+bluebuild validate recipes/recipe-nvidia.yml
 bluebuild build recipes/recipe.yml
 ```
 
