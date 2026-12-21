@@ -48,6 +48,22 @@ modules:
       # MangoWM desktop shell and clipboard helper (from Fedora's own repo, not Nix).
       - noctalia
       - wl-clipboard
+      # TeX Live + latexmk for thesis (xelatex, pdflatex) and Quarto PDF builds
+      # (see dotfiles/guides/QUARTO.md). Keeps the Fedora texlive baseline plus
+      # the small Quarto/Pandoc PDF template extras instead of scheme-medium.
+      - texlive
+      - texlive-xetex
+      - latexmk
+      - texlive-upquote
+      - texlive-framed
+      - texlive-tcolorbox
+      - texlive-soul
+      - texlive-selnolig
+      - texlive-pdfcol
+      - texlive-tikzfill
+      - texlive-xurl
+      - texlive-csquotes
+      - texlive-fvextra
 
   - type: systemd
     system:
