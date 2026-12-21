@@ -64,6 +64,8 @@ modules:
       - texlive-xurl
       - texlive-csquotes
       - texlive-fvextra
+      # HTCondor execute node for home-pool (see home-infra/deploy/home-pool/README.md).
+      - condor
 
   - type: systemd
     system:
